@@ -2,6 +2,8 @@
 
 **How I got uncensored ("abliterated") AI models running on my own PC with LM Studio. No cloud, no subscription, no filters, and nothing leaves my machine.**
 
+> **📸 Want images and video too?** See **[Part 2: Images & Video with ComfyUI](PART-2-images-and-video.md)**.
+
 This is the exact path I followed, written so you can copy it even if you've never touched local AI before. My setup has an **AMD** card, which is the harder case, so if you're on NVIDIA most of this is even easier.
 
 ---
@@ -207,5 +209,7 @@ Click the **download icon** (top right) to watch progress. On my connection all 
 | **Hugging Face** | The "GitHub for AI models", where these files are hosted |
 
 ---
+
+**Next:** [Part 2: Images & Video with ComfyUI →](PART-2-images-and-video.md)
 
 *Written December 2026. Model names and app versions change fast, so if something here doesn't match what you see, open an issue.*
